@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Recipe Dashboard</h1>
+
+    <div class="filters">
+      <input type="text" id="titleFilter" placeholder="Search Title">
+      <input type="text" id="cuisineFilter" placeholder="Search Cuisine">
+      <button id="searchBtn">Search</button>
+      <select id="resultsPerPage">
+        <option value="15">15 per page</option>
+        <option value="25">25 per page</option>
+        <option value="50">50 per page</option>
+      </select>
+    </div>
+
+    <table id="recipeTable">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Cuisine</th>
+          <th>Rating</th>
+          <th>Total Time (Mins)</th>
+          <th>Serves</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div id="pagination"></div>
+  </div>
+
+  <div id="detailsDrawer">
+    <button id="closeDrawer">Close X</button>
+    <div id="drawerContent"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
