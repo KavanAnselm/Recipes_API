@@ -1,9 +1,7 @@
-# Recipe Analytics Dashboard with Flask API and Multi-Filter Pagination System
+# Recipe API
 
 This project is a **full-stack recipe analytics dashboard** that enables users to browse, search, and analyze recipes interactively.
-
 It combines a **Flask-based REST API**, a **SQLite database**, and a **responsive front-end** built with **HTML, CSS, and JavaScript**.
-
 The application supports **multi-parameter search filters**, **real-time pagination**, and **nutritional data visualization** for enhanced user experience.
 
 ## Features
@@ -18,9 +16,13 @@ The application supports **multi-parameter search filters**, **real-time paginat
 ## Tech Stack
 
 **Frontend:** HTML, CSS, JavaScript
+
 **Backend:** Flask (Python)
+
 **Database:** SQLite
+
 **Data Format:** JSON
+
 **Tools Used:** Jupyter Notebook (for JSON preprocessing)
 
 
