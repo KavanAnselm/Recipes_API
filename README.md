@@ -671,6 +671,4 @@ Potential improvements for the project include:
 
 ## License
 
-No explicit license is currently specified in the repository.
-
-If this project is intended for public distribution, add an appropriate license file such as `MIT`, `Apache-2.0`, or another license that matches the project's intended usage.
+No explicit license.
